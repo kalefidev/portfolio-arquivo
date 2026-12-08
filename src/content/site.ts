@@ -4,13 +4,13 @@
 export const site = {
   name: 'Kaique Calefi',
   wordmark: 'kaique calefi', // followed by a ■ in signal color
-  role: 'Desenvolvedor · Sites, automações e sistemas',
+  role: 'Desenvolvedor de Automações e IA',
   domain: 'site.kaiquecalefi.online', // canonical, sitemap, robots, Open Graph
   email: 'kaiquecalefi.dev@gmail.com',
   whatsapp: '5561994028229', // 55 + DDD + número, só dígitos
 
   seo: {
-    title: 'Kaique Calefi — Desenvolvedor de sites, automações e sistemas',
+    title: 'Kaique Calefi — Desenvolvedor de automações e IA',
     description:
       'Desenvolvedor em Brasília: sites, automações e sistemas para empresas ganharem mais tempo e mais visibilidade. Veja os projetos e o que estudei.',
     ogAlt: 'Kaique Calefi — Estudo, construo e entrego. Sites, automações e sistemas.',
@@ -38,7 +38,7 @@ export const site = {
   },
 
   hero: {
-    eyebrow: 'DESENVOLVEDOR · SITES, AUTOMAÇÕES E SISTEMAS',
+    eyebrow: 'DESENVOLVEDOR DE AUTOMAÇÕES E IA',
     h1: 'Estudo, construo e entrego.',
     sub: 'Sites, automações e sistemas sob medida. Cada peça deste arquivo é um curso que virou ferramenta de trabalho.',
     cta: 'Explorar o arquivo ↓',
@@ -116,7 +116,7 @@ export const site = {
     people: [
       {
         name: 'Kaique Calefi',
-        role: 'Desenvolvedor · Sites, automações e sistemas',
+        role: 'Desenvolvedor de Automações e IA',
         photo: '/images/kaique.jpg',
         bullets: ['Sites e landing pages', 'Automação de atendimento (WhatsApp)', 'Sistemas sob medida'],
         bio: 'Aprendo rápido e vou atrás do que não sei. Hoje não construo somente sites e sistemas bonitos, mas soluções que fazem seu negócio ganhar mais tempo.',

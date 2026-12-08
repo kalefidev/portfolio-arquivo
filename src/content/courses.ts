@@ -1,6 +1,6 @@
 import type { Category, Course } from '@/types'
 
-// Source: docs/CURSOS.md + lista do Kaique (2026-11-24). Order = order in the spiral.
+// Source: docs/CURSOS.md + lista do Kaique (2026-11-24) + certificações do LinkedIn (2026-12-08). Order = order in the spiral.
 export const courses: Course[] = [
   {
     slug: 'aws-cloud',
@@ -57,9 +57,9 @@ export const courses: Course[] = [
   },
   {
     slug: 'automacao-n8n',
-    title: 'Automação com n8n',
-    institution: 'Rick Neves',
-    year: 2024,
+    title: 'Formação Gestor de Agentes de IA com n8n',
+    institution: 'Ricardo Neves',
+    year: 2026,
     category: 'automation',
     archetype: 'gears',
     status: 'concluido',
@@ -74,6 +74,51 @@ export const courses: Course[] = [
     icon: 'terminal-window',
     status: 'em-andamento',
     featured: false,
+  },
+  {
+    slug: 'engenharia-de-software-com-ia',
+    title: 'Engenharia de software na era da IA: como usar IA no fluxo real de desenvolvimento',
+    institution: 'Alura',
+    year: 2026,
+    category: 'ai',
+    archetype: 'brackets',
+    status: 'concluido',
+    featured: false,
+    certificateUrl: 'https://cursos.alura.com.br/certificate/05044e94-3854-48b7-9e8e-a38912339b1f',
+  },
+  {
+    slug: 'excel-validacao-de-dados',
+    title: 'Praticando Excel: validação de dados',
+    institution: 'Alura',
+    year: 2026,
+    category: 'data',
+    archetype: 'database',
+    status: 'concluido',
+    featured: false,
+    certificateUrl: 'https://cursos.alura.com.br/certificate/e82a472d-b145-43f6-ad16-282fe3f9cff9',
+  },
+  {
+    slug: 'git-e-github',
+    title: 'Git e GitHub: compartilhando e colaborando em projetos',
+    institution: 'Alura',
+    year: 2026,
+    category: 'devops',
+    archetype: 'icon',
+    icon: 'git-branch',
+    status: 'concluido',
+    featured: false,
+    certificateUrl: 'https://cursos.alura.com.br/certificate/2205d3d4-2d1f-4637-a843-22dfe72959be',
+  },
+  {
+    slug: 'comecando-em-programacao',
+    title: 'Começando em Programação: carreira e primeiros passos',
+    institution: 'Alura',
+    year: 2026,
+    category: 'fundamentals',
+    archetype: 'brackets',
+    status: 'concluido',
+    featured: false,
+    certificateUrl: 'https://cursos.alura.com.br/certificate/6ab44353-5b26-4f68-b8ac-88042be018dd',
   },
 ]
 

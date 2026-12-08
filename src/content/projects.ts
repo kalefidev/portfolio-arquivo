@@ -1,29 +1,29 @@
 import type { Course, Project } from '@/types'
 import { courseBySlug, courses } from './courses'
 
-// Source: docs/CONTEUDO.md › Projetos. Client work only goes public with authorization and no real data.
+// Source: docs/CONTEUDO.md › Projetos + projetos do LinkedIn (2026-12-08). Client work only goes public with authorization and no real data.
 export const projects: Project[] = [
   {
     slug: 'casa-smell',
     title: 'Casa Smell',
     kind: 'Catálogo + automação',
     description:
-      'Catálogo de perfumes com estoque via bot de WhatsApp e quiz olfativo',
+      'Catálogo de perfumes com quiz olfativo e estoque de mais de 70 itens atualizado por um bot de WhatsApp, sem mexer no site.',
     status: 'no-ar',
     url: 'https://casa-smell.casa-smell.workers.dev',
     image: '/images/projects/casa-smell.jpg',
-    stack: [],
+    stack: ['n8n', 'WhatsApp'],
     courses: ['automacao-n8n'],
     isClientWork: true,
   },
   {
     slug: 'neovian-os',
     title: 'NeoVian OS',
-    kind: 'Sistema (CRM com IA)',
+    kind: 'Sistema (CRM sob medida)',
     description:
-      'CRM com hierarquia de permissões e login',
+      'CRM feito sob medida para a Neovian, com login, níveis de acesso por perfil e back-end no Supabase ligado aos processos da empresa.',
     status: 'no-ar',
-    stack: [],
+    stack: ['Supabase'],
     courses: ['sql-e-banco-de-dados'],
     isClientWork: true,
   },
@@ -36,7 +36,7 @@ export const projects: Project[] = [
     status: 'no-ar',
     url: 'https://site-ap-alpha.vercel.app',
     image: '/images/projects/site-imobiliario-ia.jpg',
-    stack: [],
+    stack: ['Three.js', 'JavaScript'],
     isClientWork: false,
   },
   {
@@ -48,7 +48,7 @@ export const projects: Project[] = [
     status: 'em-desenvolvimento',
     url: 'https://biblioteca.kaiquecalefi.online',
     image: '/images/projects/dev-tools-library.jpg',
-    stack: [],
+    stack: ['APIs do GitHub e do npm'],
     isClientWork: false,
   },
   {
@@ -79,10 +79,10 @@ export const projects: Project[] = [
   },
   {
     slug: 'site-barbearia',
-    title: 'Site de barbearia',
-    kind: 'Site completo',
+    title: 'Ferro & Fio',
+    kind: 'Site de barbearia (demo)',
     description:
-      'Site premium com serviços, preços, unidades, equipe e pedido de agendamento direto pelo WhatsApp, com SEO local e dados estruturados.',
+      'Site de uma barbearia fictícia, feito pra demonstração: identidade da marca, serviços, preços, unidades, equipe e pedido de agendamento direto pelo WhatsApp, com SEO local e dados estruturados.',
     status: 'no-ar',
     url: 'https://base-barbearias.vercel.app',
     image: '/images/projects/site-barbearia.jpg',
@@ -95,11 +95,11 @@ export const projects: Project[] = [
     title: 'Neofy',
     kind: 'SaaS de prospecção',
     description:
-      'Acha negócios da cidade que só têm Instagram, iFood ou nada no Google e entrega o lead com a mensagem pronta, pra quem vende site. A lista de espera está no ar; o app, em construção.',
+      'Acha negócios da cidade que ainda não têm site e entrega o lead com a mensagem de abordagem pronta e um prompt para criar o site, com análise feita pela API do Gemini. A lista de espera está no ar; o app, em construção.',
     status: 'em-desenvolvimento',
     url: 'https://neofy.pages.dev',
     image: '/images/projects/neofy.jpg',
-    stack: [],
+    stack: ['Gemini API'],
     courses: ['sql-e-banco-de-dados'],
     isClientWork: false,
   },
@@ -108,9 +108,9 @@ export const projects: Project[] = [
     title: 'Prospector automático',
     kind: 'Automação (n8n + IA)',
     description:
-      'Prospecção no WhatsApp com IA: leads do Google Maps conferidos antes de entrar na fila, disparo com limite diário, a IA conversa e eu assumo pelo Telegram quando o lead esquenta.',
+      'Prospecção no WhatsApp com IA: leads do Google Maps raspados num servidor Linux com Docker, disparo com limite diário pela Evolution API, a IA trata objeções e eu assumo pelo Telegram quando o lead esquenta.',
     status: 'no-ar',
-    stack: [],
+    stack: ['n8n', 'Docker', 'Linux', 'Evolution API'],
     courses: ['automacao-n8n'],
     isClientWork: false,
   },
@@ -119,10 +119,21 @@ export const projects: Project[] = [
     title: 'Atendimento de Clínica',
     kind: 'Bot de WhatsApp',
     description:
-      'Menu de exames, coleta de dados, consulta de horários em tempo real e confirmação automática no Google Calendar, sem aumentar a equipe.',
+      'Bot que atende os pacientes de uma clínica real como um funcionário: responde com base nos dados da clínica (RAG), consulta horários, marca no Google Calendar e passa para um atendente humano quando precisa.',
     status: 'no-ar',
-    stack: [],
+    stack: ['n8n', 'OpenAI', 'RAG', 'Supabase', 'Evolution API'],
     courses: ['automacao-n8n'],
+    isClientWork: true,
+  },
+  {
+    slug: 'portfolio-3d',
+    title: 'Portfólio 3D',
+    kind: 'Site (este portfólio)',
+    description:
+      'Este site: um arquivo 3D interativo em que cada peça da espiral é um curso e os projetos apontam de volta para eles, com índice, versão sem 3D e contato pelo WhatsApp.',
+    status: 'no-ar',
+    stack: ['Next.js', 'React', 'TypeScript', 'Three.js', 'GSAP', 'Tailwind CSS'],
+    courses: ['html-e-css', 'logica-de-programacao'],
     isClientWork: false,
   },
 ]
