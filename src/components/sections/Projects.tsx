@@ -15,11 +15,18 @@ import { site } from '@/content/site'
 import { useStore } from '@/lib/store'
 
 const archive = archiveCourses()
-const { eyebrow, h2, sub, visit, openCourse } = site.projects
+const { eyebrow, h2, sub, visit, code, codeLabel, openCourse } = site.projects
 
 const previews = projects.flatMap((p) => (p.image ? [{ slug: p.slug, image: p.image }] : []))
 
-const statusTone = { 'no-ar': 'var(--color-signal)', 'em-desenvolvimento': 'var(--color-ink)', conceito: 'transparent' }
+const statusTone = {
+  'no-ar': 'var(--color-signal)',
+  'codigo-aberto': 'var(--color-ink)',
+  'em-desenvolvimento': 'var(--color-ink)',
+  conceito: 'transparent',
+}
+const smallLink =
+  'label relative z-10 cursor-pointer text-left text-ink-2 underline decoration-line underline-offset-4 transition-colors duration-(--duration-micro) hover:text-ink hover:decoration-ink active:text-ink active:decoration-ink'
 
 // The hover of a line says "this goes somewhere": only on a project with a link (DESIGN.md §8).
 const linkedRow = 'transition-colors duration-(--duration-micro) focus-within:bg-paper-2 hover:bg-paper-2'
@@ -71,13 +78,26 @@ export default function Projects() {
                     <button
                       type="button"
                       aria-label={openCourse.replace('{n}', pieceNo(archive.indexOf(course))).replace('{title}', course.title)}
-                      className="label relative z-10 cursor-pointer text-left text-ink-2 underline decoration-line underline-offset-4 transition-colors duration-(--duration-micro) hover:text-ink hover:decoration-ink active:text-ink active:decoration-ink"
+                      className={smallLink}
                       onClick={() => useStore.getState().setFocus(course.slug)}
                     >
                       Nº {pieceNo(archive.indexOf(course))} · {course.title}
                     </button>
                   </li>
                 ))}
+                {project.repo && project.repo !== project.url && (
+                  <li>
+                    <a
+                      href={project.repo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={codeLabel.replace('{title}', project.title)}
+                      className={smallLink}
+                    >
+                      {code}
+                    </a>
+                  </li>
+                )}
               </ul>
 
               {project.url ? (

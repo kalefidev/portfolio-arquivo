@@ -53,7 +53,7 @@ export interface Project {
   title: string
   kind: string
   description: string
-  status: 'no-ar' | 'em-desenvolvimento' | 'conceito'
+  status: 'no-ar' | 'codigo-aberto' | 'em-desenvolvimento' | 'conceito'
   year?: number
   url?: string
   image?: string // print for the hover preview, in public/images/projects
