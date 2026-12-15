@@ -4,6 +4,65 @@ import { courseBySlug, courses } from './courses'
 // Source: docs/CONTEUDO.md › Projetos + projetos do LinkedIn (2026-12-08). Client work only goes public with authorization and no real data.
 export const projects: Project[] = [
   {
+    slug: 'loja-pedidos',
+    title: 'Ateliê Vela',
+    kind: 'Loja full stack (demo)',
+    description:
+      'Loja fictícia de velas com catálogo, carrinho, login, checkout, "meus pedidos" e painel de admin com controle de estoque. Design system no Storybook, testes unitários, de integração e e2e, e CI/CD com Docker.',
+    status: 'no-ar',
+    year: 2026,
+    url: 'https://loja-pedidos-opal.vercel.app',
+    repo: 'https://github.com/kalefidev/loja-pedidos',
+    image: '/images/projects/loja-pedidos.jpg',
+    stack: ['TypeScript', 'React', 'Express', 'Prisma', 'PostgreSQL', 'Storybook', 'Playwright', 'Docker'],
+    courses: ['trilha-full-stack-typescript'],
+    isClientWork: false,
+  },
+  {
+    slug: 'coletor-precos',
+    title: 'Coletor de preços',
+    kind: 'Pipeline de dados (demo)',
+    description:
+      'Coleta todo dia o catálogo de dois sites feitos para treino de coleta, guarda o histórico de preço em PostgreSQL e publica tudo numa API com painel de gráficos.',
+    status: 'no-ar',
+    year: 2026,
+    url: 'https://coletor-precos.vercel.app/painel/',
+    repo: 'https://github.com/kalefidev/coletor-precos',
+    image: '/images/projects/coletor-precos.jpg',
+    stack: ['Python', 'Playwright', 'FastAPI', 'SQLAlchemy', 'PostgreSQL', 'Docker'],
+    courses: ['sql-e-banco-de-dados'],
+    isClientWork: false,
+  },
+  {
+    slug: 'helpdesk-java',
+    title: 'Helpdesk',
+    kind: 'Sistema de chamados (demo)',
+    description:
+      'Chamados de TI com SLA por prioridade: API em Spring Boot, front em Angular e um worker em .NET que consome eventos do RabbitMQ. Métricas no Grafana e deploy local em Kubernetes.',
+    status: 'codigo-aberto',
+    year: 2026,
+    url: 'https://github.com/kalefidev/helpdesk-java',
+    repo: 'https://github.com/kalefidev/helpdesk-java',
+    image: '/images/projects/helpdesk-java.jpg',
+    stack: ['Java', 'Spring Boot', 'Angular', '.NET', 'RabbitMQ', 'Kubernetes'],
+    isClientWork: false,
+  },
+  {
+    slug: 'sistema-clinica',
+    title: 'Sistema de clínica',
+    kind: 'APIs, RAG e RPA (demo)',
+    description:
+      'Quatro projetos que se conectam numa clínica fictícia: API de agendamentos sem reserva dupla, a mesma API serverless na AWS, um assistente que responde citando a fonte e um robô que importa planilhas e PDFs.',
+    status: 'no-ar',
+    year: 2026,
+    url: 'https://clinica-api-theta.vercel.app/docs',
+    repo: 'https://github.com/kalefidev/clinica-api',
+    image: '/images/projects/sistema-clinica.jpg',
+    stack: ['Node.js', 'MongoDB', 'AWS Lambda', 'DynamoDB', 'Python', 'FastAPI', 'LangChain'],
+    courses: ['aws-cloud'],
+    isClientWork: false,
+  },
+  {
     slug: 'casa-smell',
     title: 'Casa Smell',
     kind: 'Catálogo + automação',
@@ -140,6 +199,7 @@ export const projects: Project[] = [
 
 export const projectStatusLabels: Record<Project['status'], string> = {
   'no-ar': 'No ar',
+  'codigo-aberto': 'Código aberto',
   'em-desenvolvimento': 'Em desenvolvimento',
   conceito: 'Conceito',
 }

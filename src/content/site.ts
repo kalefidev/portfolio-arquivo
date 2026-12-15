@@ -94,6 +94,8 @@ export const site = {
     h2: 'O que saiu do papel.',
     sub: 'Cada projeto aponta de volta para os cursos que o tornaram possível.',
     visit: 'Ver {title}',
+    code: 'Código ↗',
+    codeLabel: 'Código de {title} no GitHub',
     openCourse: 'Abrir a peça {n}: {title}',
   },
 
