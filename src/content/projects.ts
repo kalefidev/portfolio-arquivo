@@ -4,6 +4,21 @@ import { courseBySlug, courses } from './courses'
 // Source: docs/CONTEUDO.md › Projetos + projetos do LinkedIn (2026-12-08). Client work only goes public with authorization and no real data.
 export const projects: Project[] = [
   {
+    slug: 'atendente-ia',
+    title: 'Atendente com IA',
+    kind: 'Agente de IA para WhatsApp (demo)',
+    description:
+      'Atendente da loja Ateliê Vela: responde políticas citando a fonte (busca semântica com pgvector), consulta produtos e pedidos por um servidor MCP próprio, só grava pedido depois do "sim" do cliente e passa a conversa para uma pessoa no painel. Medido por evals automatizados (34 conversas).',
+    status: 'no-ar',
+    year: 2026,
+    url: 'https://atendente-ia-coral.vercel.app',
+    repo: 'https://github.com/kalefidev/atendente-ia',
+    image: '/images/projects/atendente-ia.jpg',
+    stack: ['TypeScript', 'Vercel AI SDK', 'MCP', 'Next.js', 'Supabase', 'pgvector', 'n8n', 'Evolution API'],
+    courses: ['automacao-n8n', 'engenharia-de-software-com-ia'],
+    isClientWork: false,
+  },
+  {
     slug: 'loja-pedidos',
     title: 'Ateliê Vela',
     kind: 'Loja full stack (demo)',
